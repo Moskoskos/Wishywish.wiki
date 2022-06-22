@@ -1,6 +1,6 @@
 Welcome to the Wishywish wiki!
 
-Min foreløbige ønskeliste i usortert rekkefølge.
+Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Matlaging
 [Global G-21](https://www.prisjakt.no/product.php?p=271827)
