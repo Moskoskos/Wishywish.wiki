@@ -62,6 +62,8 @@ Ymse nytelser
 * Jagerflytur
 * [Defqon-1 Belgia](https://www.q-dance.com/en/events/defqon-1/)
 * [Tomorrowland Belgia](https://www.tomorrowland.com/home/)
+* [Blues Fest](https://www.bluesfest.net/)
+* [Tons of Rock](https://www.tonsofrock.no/)
 * Rafting
 * Baneskyting /m halvauto våpen
 * Middag med hele familien
