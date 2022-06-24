@@ -32,6 +32,23 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Data
 * [4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)
 
+## Konsum
+Ymse nytelser
+### Muserende
+* [Martinolles Crémant de Limoux Brut 2017](https://www.vinmonopolet.no/Land/Frankrike/Martinolles-Cr%C3%A9mant-de-Limoux-Brut-2017/p/3978201)
+
+### Rødt
+* [Piemonte Barbera](https://www.vinmonopolet.no/Land/Italia/Piemonte-Barbera/p/12630601)
+* [Desderi Barbera d'Asti Blu 2021](https://www.vinmonopolet.no/Land/Italia/Desderi-Barbera-d%27Asti-Blu-2021/p/6881901)
+* [Galarin Le Querce Barbera dAsti 2016](https://www.vinmonopolet.no/Land/Italia/Galarin-Le-Querce-Barbera-dAsti-2016/p/10340001)
+* [Paulo Berta Belmon Barbera d'Asti 2019](https://www.vinmonopolet.no/Land/Italia/Paulo-Berta-Belmon-Barbera-d%27Asti-2019/p/10238501)
+* [Desderi Barbera d'Asti Red Label 2015](https://www.vinmonopolet.no/Land/Italia/Desderi-Barbera-d%27Asti-Red-Label-2015/p/5947001)
+* [Ricossa Barbera 2020](https://www.vinmonopolet.no/Land/Italia/Ricossa-Barbera-2020/p/5776706)
+* [Ricossa Barbera Appassimento 2020](https://www.vinmonopolet.no/Land/Italia/Ricossa-Barbera-Appassimento-2020/p/3015701)
+* 
+
+### Aquevit
+* [Gammel Opland](https://www.vinmonopolet.no/Land/Norge/Gammel-Opland/p/1230302)
 
 ## Opplevelser
 * Banekjøring med 190E / 230E / Supra Etcetc ( her er det ildsjeler som tar kontakt)
@@ -46,3 +63,4 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * Middag med hele familien
 * Samling med venner.
 * Whiskytur
+
