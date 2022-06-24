@@ -67,4 +67,5 @@ Ymse nytelser
 * Middag med hele familien
 * Samling med venner.
 * Whiskytur
+* LAN
 
