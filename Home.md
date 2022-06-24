@@ -34,6 +34,10 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Konsum
 Ymse nytelser
+### Mat
+* Feferoni
+* https://www.matmarket.no/nettbutikk/83-paprika-pepperoni/2861-lombardi-syltet-paprika-myke-spilva-600g/
+
 ### Muserende
 * [Martinolles Crémant de Limoux Brut 2017](https://www.vinmonopolet.no/Land/Frankrike/Martinolles-Cr%C3%A9mant-de-Limoux-Brut-2017/p/3978201)
 
