@@ -51,8 +51,13 @@ Ymse nytelser
 * [Ricossa Barbera Appassimento 2020](https://www.vinmonopolet.no/Land/Italia/Ricossa-Barbera-Appassimento-2020/p/3015701)
 * 
 
+### Whisky
+* Whisky /m røyk
+
 ### Aquevit
 * [Gammel Opland](https://www.vinmonopolet.no/Land/Norge/Gammel-Opland/p/1230302)
+
+
 
 ## Opplevelser
 * Banekjøring med 190E / 230E / Supra Etcetc ( her er det ildsjeler som tar kontakt)
