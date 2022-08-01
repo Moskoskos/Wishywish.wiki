@@ -3,7 +3,7 @@ Welcome to the Wishywish wiki!
 Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Matlaging
-* [Global G-21](https://www.prisjakt.no/product.php?p=271827)
+* ~~[Global G-21](https://www.prisjakt.no/product.php?p=271827)~~
 * ~~[Minibrenner](https://www.biltema.no/verktoy/sveising/gassbrennere/minibrenner-2000041523)~~
 * [Gassbrennerlanse](https://www.jula.no/catalog/verktoy-og-maskiner/sveising-og-lodding/lodding/gassdrevet-loddeverktoy/gassbrennerlanse-218204/)
 * [Smoker (Pellet, wood, etcetc)](https://www.bbqshop.no/produktkategori/grill/traeger-pelletgrills/)
