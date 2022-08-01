@@ -10,7 +10,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * [Steketermometerblokk](https://prisguiden.no/produkt/meater-block-traadloest-steketermometersett-454695)
 
 ## Lyd
-* [DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)
+* ~~[DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)~~
 
 ## Foto
 * [Linselokk](https://www.sony.no/electronics/kameraobjektiver-deksel/alc-f405s)
