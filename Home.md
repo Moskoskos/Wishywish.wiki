@@ -8,6 +8,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * [Gassbrennerlanse](https://www.jula.no/catalog/verktoy-og-maskiner/sveising-og-lodding/lodding/gassdrevet-loddeverktoy/gassbrennerlanse-218204/)
 * [Smoker (Pellet, wood, etcetc)](https://www.bbqshop.no/produktkategori/grill/traeger-pelletgrills/)
 * [Steketermometerblokk](https://prisguiden.no/produkt/meater-block-traadloest-steketermometersett-454695)
+* [Slipestav](https://www.prisjakt.no/product.php?p=1103843)
 
 ## Lyd
 * ~~[DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)~~
