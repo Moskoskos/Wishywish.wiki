@@ -20,6 +20,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Jakt og Friluft
 * ~~[Myggnetting Ansikt](https://prisguiden.no/kategorier/myggnetting-til-friluft?f[2][]=Mygghatt)~~
 * Jerven fjellduk
+* [Ulvang Rav Turtle Neck](https://www.xxl.no/ulvang-rav-100-turtle-neck-half-zip-ulltroye-herre-svart/p/1198452_1_style)
 
 
 ## Verktøy / Redskap
