@@ -21,9 +21,6 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * Jerven fjellduk
 
 
-## Bil
-* [Mercedes Benz 500E 6.0AMG (E60 AMG) W124](https://www.finn.no/car/used/ad.html?finnkode=180819670)
-
 ## Verktøy / Redskap
 * ~~[Slangesett til K5](https://www.clasohlson.com/no/Slangesett-HK-7%2C5-K%C3%A4rcher%2C-h%C3%A5ndtak-og-slange-7%2C5-m/p/Pr513435000)~~
 * ~~[Skumkanon](https://www.jernia.no/hjem-og-hage/hage-og-uterom/h%C3%B8ytrykkspyler/tilbeh%C3%B8r-h%C3%B8ytrykk/k%C3%A4rcher-skumlegger-med-dosering-0%2C6l/p/58012068)~~
