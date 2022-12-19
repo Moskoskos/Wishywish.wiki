@@ -33,7 +33,6 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Konsum
 Ymse nytelser
 ### Mat
-* Feferoni
 * https://www.matmarket.no/nettbutikk/83-paprika-pepperoni/2861-lombardi-syltet-paprika-myke-spilva-600g/
 
 ### Muserende
@@ -54,8 +53,6 @@ Ymse nytelser
 
 ### Aquevit
 * [Gammel Opland](https://www.vinmonopolet.no/Land/Norge/Gammel-Opland/p/1230302)
-
-
 
 ## Opplevelser
 * Banekjøring med 190E / 230E / Supra Etcetc ( her er det ildsjeler som tar kontakt)
