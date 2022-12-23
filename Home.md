@@ -28,6 +28,11 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * ~~[Skumkanon](https://www.jernia.no/hjem-og-hage/hage-og-uterom/h%C3%B8ytrykkspyler/tilbeh%C3%B8r-h%C3%B8ytrykk/k%C3%A4rcher-skumlegger-med-dosering-0%2C6l/p/58012068)~~
 * [Håndfres](https://prisguiden.no/produkt/ryobi-oneplus-r18tr-0-18v-uten-batteri-336409)
 * [Hekksaks /m vridbart håndtak](https://www.prisjakt.no/product.php?p=4432521#reviews)
+* [Tripod](https://www.komplett.no/product/1157649/hjem-fritid/verktoey/laser-vater/protech-tripod-stativ-25-cm) 93,-
+* [Krysslaser 10m og stativ](https://www.komplett.no/product/1174085/hjem-fritid/verktoey/laser-vater/protech-hobbysnekker) 489,-
+* [Krysslaser 10m, stativ og målestang](https://www.komplett.no/product/1174079/hjem-fritid/verktoey/laser-vater/protech-hobbysnekker) 849,-
+* [Krysslaser 360 20m og stativ](https://www.komplett.no/product/1174083/hjem-fritid/verktoey/laser-vater/protech-hobbysnekker-proff) 1298,-
+* 
 
 ## Data
 * [4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)
