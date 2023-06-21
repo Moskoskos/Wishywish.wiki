@@ -14,8 +14,10 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Litteratur
 * [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
 * [The origins of totalitarianism](https://www.norli.no/boker/dokumentar-og-fakta/historie-og-dokumentar/krig-og-historie/the-origins-of-totalitarianism)
+* [Critical Race Theory - The Key Writings That Formed the Movement](https://www.ark.no/produkt/boker/dokumentar-og-faktaboker/critical-race-theory-9781565842717)
 * [Gender Identity Disorder and Psychosexual Problems in Children and Adolescents](https://www.amazon.com/Identity-Disorder-Psychosexual-Problems-Adolescents/dp/0898622662)
 * [Ex-Gay Research - Analyzing the Spitzer Study and Its Relation to Science, Religion, Politics, and Culture](https://www.ark.no/produkt/boker/dokumentar-og-faktaboker/ex-gay-research-9781560235576)
+* [How To Be an Antiracist](https://www.ark.no/produkt/boker/dokumentar-og-faktaboker/how-to-be-an-antiracist-9781847925992)
 
 ## Lyd
 * ~~[DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)~~
