@@ -11,6 +11,12 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * [Steketermometerblokk](https://prisguiden.no/produkt/meater-block-traadloest-steketermometersett-454695)
 * [Slipestav](https://www.prisjakt.no/product.php?p=1103843)
 
+## Litteratur
+* [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
+* [The origins of totalitarianism](https://www.norli.no/boker/dokumentar-og-fakta/historie-og-dokumentar/krig-og-historie/the-origins-of-totalitarianism)
+* [Gender Identity Disorder and Psychosexual Problems in Children and Adolescents](https://www.amazon.com/Identity-Disorder-Psychosexual-Problems-Adolescents/dp/0898622662)
+* [Ex-Gay Research - Analyzing the Spitzer Study and Its Relation to Science, Religion, Politics, and Culture](https://www.ark.no/produkt/boker/dokumentar-og-faktaboker/ex-gay-research-9781560235576)
+
 ## Lyd
 * ~~[DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)~~
 
@@ -36,7 +42,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Data
 * [4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)
-* [Skjermstativ](https://www.clasohlson.com/no/Deltaco-Gaming-GAM-040-dobbelt-skjermfeste/p/Pr389648000)
+* ~~[Skjermstativ](https://www.clasohlson.com/no/Deltaco-Gaming-GAM-040-dobbelt-skjermfeste/p/Pr389648000)~~
 
 ## Konsum
 Ymse nytelser
@@ -63,7 +69,7 @@ Ymse nytelser
 * [Gammel Opland](https://www.vinmonopolet.no/Land/Norge/Gammel-Opland/p/1230302)
 
 ## Opplevelser
-* Banekjøring med 190E / 230E / Supra Etcetc ( her er det ildsjeler som tar kontakt)
+* Banekjøring med 190E / 230E / Supra Etcetc
 * Kokkekurs ( Generelle, Thai, BBQ, Etisk, etc)
 * Slaktekurs
 * Jakt
