@@ -43,6 +43,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * 
 
 ## Data
+* [Tastatur](https://www.prisjakt.no/product.php?p=5184668)
 * [4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)
 * ~~[Skjermstativ](https://www.clasohlson.com/no/Deltaco-Gaming-GAM-040-dobbelt-skjermfeste/p/Pr389648000)~~
 
