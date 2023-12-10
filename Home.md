@@ -23,7 +23,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * ~~[DAC. Typ forsterker for 2 høytalere og en sub.](https://www.amazon.com/Bluetooth-Audio-Amplifier-Integrated-BT30A-Silver/dp/B07K7NJ4QN)~~
 
 ## Foto
-* [Linselokk](https://www.sony.no/electronics/kameraobjektiver-deksel/alc-f405s)
+* ~~[Linselokk](https://www.sony.no/electronics/kameraobjektiver-deksel/alc-f405s)~~
 
 ## Jakt og Friluft
 * ~~[Myggnetting Ansikt](https://prisguiden.no/kategorier/myggnetting-til-friluft?f[2][]=Mygghatt)~~
@@ -44,7 +44,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Data
 * [Tastatur](https://www.prisjakt.no/product.php?p=5184668)
-* [4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)
+* ~~[4TB Harddisk](https://prisguiden.no/produkt/seagate-barracuda-4tb-st4000dm004-311383)~~
 * ~~[Skjermstativ](https://www.clasohlson.com/no/Deltaco-Gaming-GAM-040-dobbelt-skjermfeste/p/Pr389648000)~~
 
 ## Konsum
