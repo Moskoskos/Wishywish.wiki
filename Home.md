@@ -5,11 +5,9 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Matlaging
 * ~~[Global G-21](https://www.prisjakt.no/product.php?p=271827)~~
 * ~~[Minibrenner](https://www.biltema.no/verktoy/sveising/gassbrennere/minibrenner-2000041523)~~
-* [Gassbrennerlanse](https://www.jula.no/catalog/verktoy-og-maskiner/sveising-og-lodding/lodding/gassdrevet-loddeverktoy/gassbrennerlanse-218204/)
-* [Smoker (Pellet, wood, etcetc)](https://www.bbqshop.no/produktkategori/grill/traeger-pelletgrills/)
 * [Steketermomenter](https://www.prisjakt.no/product.php?p=5247829)
 * [Steketermometerblokk](https://prisguiden.no/produkt/meater-block-traadloest-steketermometersett-454695)
-* [Slipestav](https://www.prisjakt.no/product.php?p=1103843)
+* ~~[Slipestav](https://www.prisjakt.no/product.php?p=1103843)~~
 
 ## Litteratur
 * [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
