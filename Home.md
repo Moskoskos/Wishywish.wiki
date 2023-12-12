@@ -5,8 +5,6 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 ## Matlaging
 * ~~[Global G-21](https://www.prisjakt.no/product.php?p=271827)~~
 * ~~[Minibrenner](https://www.biltema.no/verktoy/sveising/gassbrennere/minibrenner-2000041523)~~
-* [Steketermomenter](https://www.prisjakt.no/product.php?p=5247829)
-* [Steketermometerblokk](https://prisguiden.no/produkt/meater-block-traadloest-steketermometersett-454695)
 * ~~[Slipestav](https://www.prisjakt.no/product.php?p=1103843)~~
 
 ## Litteratur
@@ -27,7 +25,11 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * ~~[Myggnetting Ansikt](https://prisguiden.no/kategorier/myggnetting-til-friluft?f[2][]=Mygghatt)~~
 * Jerven fjellduk
 * [Ulvang Rav Turtle Neck](https://www.xxl.no/ulvang-rav-100-turtle-neck-half-zip-ulltroye-herre-svart/p/1198452_1_style)
-
+* [Gassbrenner 102](https://www.skittfiske.no/eagle-products/173805/eagle-fms-102-brenner-115g-med-piezo-testvinner-gassbrenner-fra-eagle)
+  Eller
+  [Gassbrenner 105](https://www.skittfiske.no/eagle-products/145418/eagle-fms-105-brenner-220g-bestselgende-solid-og-st%c3%b8dig-gassbrenner)
+* [Gass](https://www.skittfiske.no/jetboil/148769/jetboil-jetpower-gass-230g-gassboks-med-h%c3%b8yytelses-propan-isobutan)
+* [Stekepanne](https://www.skittfiske.no/trangia/159869/trangia-non-stick-stekepanne-24cm-med-avtagbart-h%c3%a5ndtak)
 
 ## Verktøy / Redskap
 * ~~[Slangesett til K5](https://www.clasohlson.com/no/Slangesett-HK-7%2C5-K%C3%A4rcher%2C-h%C3%A5ndtak-og-slange-7%2C5-m/p/Pr513435000)~~
