@@ -22,6 +22,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 
 ## Foto
 * ~~[Linselokk](https://www.sony.no/electronics/kameraobjektiver-deksel/alc-f405s)~~
+* [Tamron 17-70/f2.8](https://www.prisjakt.no/product.php?p=5667336)
 * [Sigma 18-50/2.8 DC DN Contemporary for Sony E](https://www.prisjakt.no/product.php?p=5932747)
 
 ## Jakt og Friluft
