@@ -7,6 +7,9 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * ~~[Minibrenner](https://www.biltema.no/verktoy/sveising/gassbrennere/minibrenner-2000041523)~~
 * ~~[Slipestav](https://www.prisjakt.no/product.php?p=1103843)~~
 
+Wok-panne
+Kinesisk kokkekniv (cleaver)
+
 ## Litteratur
 * [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
 * [The origins of totalitarianism](https://www.norli.no/boker/dokumentar-og-fakta/historie-og-dokumentar/krig-og-historie/the-origins-of-totalitarianism)
