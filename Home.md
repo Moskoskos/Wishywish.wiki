@@ -6,9 +6,8 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * ~~[Global G-21](https://www.prisjakt.no/product.php?p=271827)~~
 * ~~[Minibrenner](https://www.biltema.no/verktoy/sveising/gassbrennere/minibrenner-2000041523)~~
 * ~~[Slipestav](https://www.prisjakt.no/product.php?p=1103843)~~
-
-Wok-panne
-Kinesisk kokkekniv (cleaver)
+* Wok-panne
+* Kinesisk kokkekniv (cleaver)
 
 ## Litteratur
 * [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
