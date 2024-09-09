@@ -10,6 +10,7 @@ Min foreløpige ønskeliste i usortert rekkefølge.
 * Kinesisk kokkekniv (cleaver)
 
 ## Litteratur
+* [The Pragmatic Programmer by Andy Hunt and Dave Thomas](https://www.adlibris.com/no/bok/pragmatic-programmer-the-9780135957059)
 * [The Discovery Of The Unconscious](https://www.adlibris.com/no/bok/the-discovery-of-the-unconscious-9780465016730)
 * [The origins of totalitarianism](https://www.norli.no/boker/dokumentar-og-fakta/historie-og-dokumentar/krig-og-historie/the-origins-of-totalitarianism)
 * [Critical Race Theory - The Key Writings That Formed the Movement](https://www.ark.no/produkt/boker/dokumentar-og-faktaboker/critical-race-theory-9781565842717)
